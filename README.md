@@ -36,7 +36,7 @@ Screenshot of Power Query after cleaning for confidentiality:
 ## 📊 Dashboard Architecture
 The Power BI report is organized into dedicated analytical sections:
 
-**Total Baptisms by Campus (Column Chart):** A high-level comparative view evaluating total baptism volume across all four campuses. (Photo shown below in Before and After section.)
+**Total Baptisms by Campus (Column Charts):** A high-level comparative view evaluating total baptism volume across all four campuses. (Photo shown below in Before and After section.)
 
 **Total Baptisms by Year (Line Graphs):** Multi-year trend analysis highlighting longitudinal growth, seasonal shifts, and year-over-year performance. (Photo shown above in Project Overview section.)
 
