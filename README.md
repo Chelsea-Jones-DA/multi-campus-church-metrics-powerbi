@@ -92,7 +92,8 @@ The Power BI report is organized into dedicated analytical sections:
 
 ---
 ## 📂 Repository Contents
-* `README.md` - Project overview, data preparation summary, and report structure.
-* `"C:\Users\chela\Desktop\Baptism YTD 2026 PBI.pbix"` - Cleaned, anonymized Power BI report covering all six sections.
-* `"C:\Users\chela\Downloads\PBIX"` - "Before cleaning" data snapshots and finished Power BI report visuals. 
+* `"README.md"` - Project overview, data preparation summary, and report structure.
+* `"Baptism YTD 2026 Public.pbix"` - Cleaned, anonymized Power BI report covering all six sections.
+* `"Screenshots"` - "Before cleaning" data snapshots and finished Power BI report visuals.
+  
 * *Note: The original raw Excel workbook is excluded to preserve organizational confidentiality.*
