@@ -1,0 +1,15 @@
+# Operating system & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Raw data files (keep confidential source spreadsheets out of Git)
+*.xlsx
+*.xls
+*.csv
+*.tsv
+
+# Temporary Power BI backup / autosave files
+*.tmp
+*.bak
