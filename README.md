@@ -9,7 +9,7 @@ This project transforms a large, multi-sheet Excel dataset tracking organization
 To protect organizational confidentiality and adhere to data privacy best practices, all identifying details were removed and campus identifiers were standardized to **Campus 1, Campus 2, Campus 3, and Campus 4**. The raw source file is excluded from this repository to maintain strict confidentiality.
 
 Screenshot of visualizations created to display total baptisms by year over all four campuses: 
-<img width="1920" height="1020" alt="Total Baptism by Year" src="https://github.com/user-attachments/assets/f74613a9-8347-40d2-9b75-d18ee1ff5681" />
+![Screenshot of visualizations created to display total baptisms by year over all four campuses:](screenshots/Total%20Baptisms%20by%20Year.png)
 
 ---
 
@@ -48,23 +48,21 @@ The Power BI report is organized into dedicated analytical sections:
 ## ⛪ Campus Visualizations 
 **Campus 1:** Multiple charts showing attendance totals that are color coded based on age group and service category (Sunday and Wednesday attendance along with visuals displaying Sunday vs. Wednesday attendance comparisons with trend line), a scatter plot graph showing the ages of those baptized based on year, along with three KPI cards revealing the total number, the average age, and oldest age of people baptized. 
 
-<img width="1920" height="1020" alt="Campus 1 PBI" src="https://github.com/user-attachments/assets/f8de9649-3a8b-4009-acf6-2cad1a6d8911" />
+![Campus 1](screenshots/Campus%201.png)
 
 
 **Campus 2:** Similar to Campus 1, but less visuals as this campus does not have as many services as Campus 1. 
 
-<img width="1920" height="1020" alt="Campus 2 PBI" src="https://github.com/user-attachments/assets/87f0dd8f-531a-4720-84f5-a4a42dfe4cf5" />
+![Campus 2](screenshots/Campus%202.png)
 
 
 **Campus 3:** Dedicated multi-visual breakdown tracking Campus 3's specific KPIs and historical trends; specifically Sunday attendance metrics based on service date and baptism statistics.
 
-<img width="1920" height="1020" alt="Campus 3 PBI" src="https://github.com/user-attachments/assets/62945912-da94-4166-aa4f-ddb417102bf9" />
-
+![Campus 3](screenshots/Campus%203.png)
 
 **Campus 4:** This campus had less data as it is the newest and smallest campus of this multi-campus church. 
 
-<img width="1920" height="1020" alt="Campus 4 PBI" src="https://github.com/user-attachments/assets/69a8c7b8-30b3-4139-a989-6adcebc74a16" />
-
+![Campus 4](screenshots/Campus%204.png)
 
 ---
 
@@ -78,10 +76,10 @@ The Power BI report is organized into dedicated analytical sections:
 
 
 ### After Cleaning (Power BI Report)
-*Screenshots of the final interactive Power BI visuals*
+*Screenshots of the final Power Query and interactive Power BI visual*
 <img width="1920" height="1020" alt="Campus 1 After Cleaning" src="https://github.com/user-attachments/assets/8515df8e-a7e9-4aa3-b8d6-e28bda7ad793" />
 
-<img width="1920" height="1020" alt="Total Baptism by Campus" src="https://github.com/user-attachments/assets/280ec41b-da4a-4b04-80d1-0aa05e9300ac" />
+![Total Baptisms by Campus](screenshots/Total%20Baptisms%20by%20Campus.png)
 
 
 ---
